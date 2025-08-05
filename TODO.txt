@@ -1,0 +1,26 @@
+Controller
+Mamadou
+
+CNC
+Jordan
+
+Panneau
+Joseph
+
+Outil
+Jabeur
+
+Coupe
+Nicolas
+
+CoupeAxiale
+Nicolas
+
+DTO
+(À implémenter par les gens qui ont une classe retournable en DTO)
+
+ZoneInterdite ( juste le squelette car pas à implémenter live )
+Jabeur
+
+MainWindow 
+(À faire lorsque nous aurons un domaine qui fonctionne)
